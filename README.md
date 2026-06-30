@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/9b77340a-e214-4342-a914-6a771175742d
+View your app in AI Studio: https://citizen-complaint-tracker-230824115532.asia-southeast1.run.app
 
 ## Run Locally
 
